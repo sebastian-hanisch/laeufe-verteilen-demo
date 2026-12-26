@@ -91,6 +91,17 @@ Unten folgen eine Auswahl Lauf für Lauf, die **Kernfrage**, fünf Experimente, 
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/wer-bekommt-die-naechsten-laeufe-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Eine Simulation liefert zu jeder Variante nur verrauschte Läufe, und die Zahl der Läufe ist begrenzt. Man kann sie gleich verteilen. Oder man schaut nach einem **Anlauf** auf den Zwischenstand und gibt die nächsten Läufe den Varianten, die noch im Rennen sind: nah an der Führenden oder stark schwankend. Dafür gibt es bekannte Verfahren. Die Falle: Nach sehr wenigen Läufen kann eine gute Variante zufällig schwach und zugleich verlässlich aussehen und bekommt dann kaum noch etwas. Die Demo vergleicht die Verfahren mit der Gleichverteilung. Für ihre Aufgaben sagt keines eine Trefferquote zu.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/wer-bekommt-die-naechsten-laeufe-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert das Verteilen", expanded=True):
     st.markdown(
         """
@@ -503,6 +514,26 @@ with st.expander("🔧 Alle Aufgaben im Vergleich"):
 
 # --- Mathematik -------------------------------------------------------------------------------------------------------------------------------------
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/wer-bekommt-die-naechsten-laeufe-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben sind $k$ Varianten, deren Läufe $Y_{ij}$ verrauscht sind, und ein Budget von $T$ Läufen. Gesucht ist eine Verteilregel, die am Ende möglichst oft die beste Variante $b$ wählt oder den Abstand der gewählten zur besten klein hält.
+
+| Symbol | Bedeutung |
+|---|---|
+| $k$, $T$ | Zahl der Varianten; Zahl der Läufe insgesamt |
+| $Y_{ij}$ | Ergebnis des Laufs $j$ der Variante $i$ |
+| $\mu_i$, $\sigma_i$ | wahres Mittel und wahre Streuung der Variante $i$ |
+| $b$, $\hat b$ | wirklich beste Variante; gewählte Variante (in den OCBA-Formeln: die mit dem größten Mittel) |
+| $n_i$, $\bar y_i$, $S_i^2$ | Zahl der Läufe, Mittel und Stichprobenvarianz der Variante $i$ |
+| $n_0$ | Läufe je Variante im Anlauf |
+| $d_i$ | Abstand der Variante $i$ zur Führenden |
+| $\delta$ | Abstand, den man noch als gut genug ansieht |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/wer-bekommt-die-naechsten-laeufe-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Problem.** $k$ Varianten; Lauf $j$ der Variante $i$ liefert $Y_{ij}$ mit Mittel $\mu_i$ und Streuung $\sigma_i$. Größer ist besser (an der Lkw-Abfertigung
