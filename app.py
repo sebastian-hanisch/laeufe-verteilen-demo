@@ -305,8 +305,9 @@ werte2 = [w for _, w in reihen[e2_fassung]]
 _verdikt(ev.verdict_e2(C.E2_FASSUNG_NAMEN[e2_fassung], e2_n0, eintrag2, zellen2[P.GLEICH], (min(werte2), max(werte2))))
 
 st.caption("Eine Rechnung dazu: Bei 8,0 % aller Anläufe aus zwei Läufen liegt die geschätzte Streuung einer Variante unter einem Zehntel der wahren; bei "
-           "10 Varianten trifft das in 56 % der Auswahlen mindestens eine. Mit fünf Läufen sind es 0,02 % je Variante. In der OCBA-Formel bekommt eine Variante, deren "
-           "Streuung auf ein Zehntel unterschätzt ist, nur ein Hundertstel des Sollanteils. Dass das die Verluste in den Kurven erklärt, ist eine Deutung.")
+           "10 Varianten trifft das in 56 % der Auswahlen mindestens eine. Mit fünf Läufen sind es 0,02 % je Variante. In der OCBA-Formel sinkt bei einer Variante, deren "
+           "Streuung auf ein Zehntel unterschätzt ist, das Gewicht S²/d² auf ein Hundertstel (der Sollanteil ist dieses Gewicht geteilt durch die Summe aller Gewichte). "
+           "Dass das die Verluste in den Kurven erklärt, ist eine Deutung.")
 st.markdown("**Über die 32 festen Aufgaben** (k = 5, 20, 100; je vier Lagen): in wie vielen lag die Fassung hinter der Gleichverteilung?")
 uebersicht = []
 for fassung, n0s in (("ocba/eigen", (2, 3, 5)), ("ocba/gepoolt", (2,)), ("kg/eingesetzt", (2, 3, 5)), ("kg/student", (3, 5)),
@@ -370,8 +371,10 @@ _tabelle(pd.DataFrame([{
 } for s in kurven]))
 rand = ev.e3_rand(tab) if (e3_lage == "unguenstig" and e3_n0 == 5) else None
 _verdikt(ev.verdict_e3("OCBA", e3_n0, e3_lage, ev.e3_zeilen(tab, e3_lage, f"ocba/eigen/{e3_n0}"), rand))
-st.caption("Für OCBA mit zwei Varianten und festem n0 zeigen Wu und Zhou (2018), dass die Fehlwahlquote bei wachsendem Budget nur langsamer als exponentiell "
-           "fällt (unabhängige Normalläufe). Ob das die Kurve mit zehn Varianten erklärt, ist eine Deutung und hier nicht geprüft.")
+st.caption("Für OCBA und zwei Abwandlungen mit festem n0 zeigen Wu und Zhou (2018, Satz 3.1), dass die Fehlwahlquote bei wachsendem Budget nur langsamer als "
+           "exponentiell fällt, für beliebig viele Varianten mit paarweise verschiedenen Mitteln (unabhängige Normalläufe). Die ungünstigste Lage (alle Verfolger gleich) "
+           "erfüllt diese Voraussetzung nicht, und die hier gerechnete Zuteilung ist nicht genau eine der drei Fassungen. Ob der Satz die Kurve erklärt, ist eine Deutung "
+           "und hier nicht geprüft.")
 
 st.markdown("---")
 

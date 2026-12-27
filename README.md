@@ -143,8 +143,8 @@ Unter gleich verteilt lagen in dieser Lage nur OCBA mit eigener Varianz (n0 = 2 
 Gepoolte Varianz senkte die Rückstände von OCBA bei n0 = 2 von 12 auf 3: Der Befund hängt an der Umsetzung. Dabei ist die Annahme gleicher Streuungen in 8 der 32 Aufgaben falsch,
 und n0 = 2 liegt unter dem n0 ≥ 5, das die zitierte OCBA-Prozedur verlangt. Knowledge Gradient mit eingesetzter Varianz kann bei kurzem Anlauf weit fallen
 (k = 100, beste knapp vorn, 30 je Variante: 0,521 / 0,918 / 0,968 bei n0 = 2 / 3 / 5; gleich verteilt 0,581). Die Student-Fassung hat ihren Preis an anderer Stelle: k = 100, Treppe, 10 je Variante 0,856 gegen 0,975 (eingesetzt).
-Eine Rechnung zum Mechanismus: Bei 8,0 % aller Anläufe aus zwei Läufen liegt die geschätzte Streuung unter einem Zehntel der wahren (mindestens eine von 10 Varianten: 56 %), mit fünf Läufen 0,02 %. Eine so unterschätzte
-Variante bekommt in der OCBA-Formel ein Hundertstel ihres Sollanteils. Dass das die Kurven erklärt, ist eine Deutung.
+Eine Rechnung zum Mechanismus: Bei 8,0 % aller Anläufe aus zwei Läufen liegt die geschätzte Streuung unter einem Zehntel der wahren (mindestens eine von 10 Varianten: 56 %), mit fünf Läufen 0,02 %. Bei einer so unterschätzten
+Variante sinkt in der OCBA-Formel das Gewicht S²/d² auf ein Hundertstel (der Sollanteil ist dieses Gewicht geteilt durch die Summe aller Gewichte). Dass das die Kurven erklärt, ist eine Deutung.
 
 ### Hilft mehr Budget jedem gleich?
 
@@ -163,7 +163,7 @@ k = 10, beste knapp vorn, PCS:
 
 OCBA mit n0 = 5 liegt bis 30 je Variante über gleich verteilt und ab 50 darunter; mit n0 = 2 liegt es nur bei 10 darüber. Bei 100 je Variante und k = 5 bzw. 20 wählte das Abstimmen n0 = 50 (die Hälfte des Budgets im Anlauf; bei Gleichstand das kleinere n0):
 gemessen 1,000 gegen 0,999 bzw. 1,000 gegen 0,996, beide knapp darüber: mehr als 2 SE, aber weniger als die Schwelle 0,005, nahe an der Obergrenze 1 (n0 = 5: 0,967 bzw. 0,915, darunter). Für die Kurve mit k = 10 ist kein abgestimmtes n0 gemessen.
-Literatur: Wu und Zhou (2018) zeigen für OCBA mit zwei Varianten und festem n0 (unabhängige Normalläufe), dass die Fehlwahlquote nur langsamer als exponentiell fällt. Ob das die Kurve mit zehn Varianten erklärt, ist eine Deutung.
+Literatur: Wu und Zhou (2018, Satz 3.1) zeigen für OCBA und zwei Abwandlungen mit festem n0 (unabhängige Normalläufe), dass die Fehlwahlquote nur langsamer als exponentiell fällt, für beliebig viele Varianten mit paarweise verschiedenen Mitteln. Die Lage „beste knapp vorn“ (alle anderen gleich) erfüllt diese Voraussetzung nicht, und die hier gerechnete Zuteilung ist nicht genau eine der drei Fassungen. Ob der Satz die Kurve erklärt, ist eine Deutung.
 
 Gestreut, PCS:
 
